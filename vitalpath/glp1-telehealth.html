@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Board-certified GLP-1 telehealth. Free consultation with licensed physicians. Personalized weight loss plans delivered to your door.">
+  <meta name="theme-color" content="#0A8F87">
+  <title>VitalPath — GLP-1 Telehealth Weight Loss Clinic</title>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+        crossorigin="anonymous">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        crossorigin="anonymous">
+
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="css/glp1-telehealth.css">
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ══ NAV ══════════════════════════════ -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top" role="navigation" aria-label="Main navigation">
+    <div class="container" style="max-width:1200px">
+      <a class="navbar-brand" href="#" aria-label="VitalPath home">Vital<span>Path</span></a>
+
+      <button class="navbar-toggler border-0" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navContent"
+              aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="#how">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#doctors">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Results</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item ms-1">
+            <a href="tel:+18005551234" class="nav-link nav-phone-link">
+              <i class="fas fa-phone-alt fa-sm" aria-hidden="true"></i> (800) 555-1234
+            </a>
+          </li>
+          <li class="nav-item ms-2">
+            <a href="#booking" class="btn btn-teal">Book Free Consult</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ MAIN ═════════════════════════════ -->
+  <main id="main">
+
+  <!-- ── HERO ── -->
+  <section id="hero" aria-labelledby="hero-h1">
+    <div class="container" style="max-width:1200px">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-6 hero-copy fade-up">
+          <p class="eyebrow mb-3">
+            <i class="fas fa-check-circle me-1" aria-hidden="true"></i>
+            FDA-Approved GLP-1 Treatment
+          </p>
+          <h1 id="hero-h1" class="display mb-4">Lose weight.<br>Reclaim <em>your life</em>.</h1>
+          <p class="hero-lead mb-4">
+            Personalized GLP-1 therapy from board-certified physicians.
+            Start with a free consultation — and receive your first prescription
+            in as little as 48 hours, delivered to your door.
+          </p>
+          <div class="trust-row mb-5">
+            <span class="trust-chip"><i class="fas fa-shield-halved fa-xs" aria-hidden="true"></i> HIPAA Compliant</span>
+            <span class="trust-chip"><i class="fas fa-user-doctor fa-xs" aria-hidden="true"></i> Board-Certified MDs</span>
+            <span class="trust-chip"><i class="fas fa-truck-fast fa-xs" aria-hidden="true"></i> Free 2-Day Delivery</span>
+            <span class="trust-chip"><i class="fas fa-star fa-xs" aria-hidden="true"></i> 4.9 / 5 · 2,400+ reviews</span>
+          </div>
+          <div class="d-none d-lg-block">
+            <a href="#booking" class="btn btn-coral">
+              Book My Free Consultation <i class="fas fa-arrow-right ms-1" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6 fade-up" style="transition-delay:.1s">
+          <div id="booking" class="booking-card" role="region" aria-labelledby="form-title">
+            <h2 id="form-title" class="mb-1">Start Your Free Consultation</h2>
+            <p class="small text-muted mb-4">No commitment. Get matched with a doctor today.</p>
+
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+              <div class="check-circle">
+                <i class="fas fa-check-circle" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">You're on your way!</h3>
+              <p class="small text-muted mb-0" style="max-width:260px;margin:0 auto">
+                Check your email. A doctor will reach out within 2 hours.
+              </p>
+            </div>
+
+            <form id="consultForm" novalidate aria-label="Consultation booking form">
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <label for="firstName" class="form-label">First Name<span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" class="form-control" id="firstName" name="firstName"
+                         placeholder="Sarah" autocomplete="given-name" required aria-required="true"
+                         aria-describedby="err-firstName">
+                  <div class="invalid-feedback" id="err-firstName" role="alert">Required</div>
+                </div>
+                <div class="col-sm-6">
+                  <label for="lastName" class="form-label">Last Name<span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" class="form-control" id="lastName" name="lastName"
+                         placeholder="Johnson" autocomplete="family-name" required aria-required="true"
+                         aria-describedby="err-lastName">
+                  <div class="invalid-feedback" id="err-lastName" role="alert">Required</div>
+                </div>
+                <div class="col-12">
+                  <label for="email" class="form-label">Email Address<span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" class="form-control" id="email" name="email"
+                         placeholder="sarah@example.com" autocomplete="email" required aria-required="true"
+                         aria-describedby="err-email">
+                  <div class="invalid-feedback" id="err-email" role="alert">Enter a valid email address</div>
+                </div>
+                <div class="col-12">
+                  <label for="phone" class="form-label">Phone Number<span class="req" aria-hidden="true">*</span></label>
+                  <input type="tel" class="form-control" id="phone" name="phone"
+                         placeholder="(555) 000-0000" autocomplete="tel" required aria-required="true"
+                         maxlength="14" aria-describedby="err-phone">
+                  <div class="invalid-feedback" id="err-phone" role="alert">Enter a valid phone number</div>
+                </div>
+                <div class="col-12">
+                  <label for="goal" class="form-label">Primary Health Goal</label>
+                  <select class="form-select" id="goal" name="goal">
+                    <option value="" disabled selected>Select your goal…</option>
+                    <option value="weight">Sustainable Weight Loss</option>
+                    <option value="diabetes">Type 2 Diabetes Management</option>
+                    <option value="metabolic">Metabolic Health</option>
+                    <option value="cardio">Cardiovascular Risk Reduction</option>
+                    <option value="general">General Wellness</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="consent" name="consent"
+                           required aria-required="true" aria-describedby="err-consent">
+                    <label class="form-check-label" for="consent" style="font-size:12px;color:var(--slate)">
+                      I consent to telehealth services and agree to the
+                      <a href="#" style="color:var(--teal)">Terms of Service</a> and
+                      <a href="#" style="color:var(--teal)">Privacy Policy</a>.
+                    </label>
+                    <div class="invalid-feedback" id="err-consent" role="alert">You must agree to continue</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-coral w-100 justify-content-center" id="submitBtn"
+                          style="display:flex;align-items:center;gap:8px;padding:15px">
+                    Book My Free Consultation
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <div class="col-12">
+                  <div class="hipaa-note">
+                    <i class="fas fa-lock fa-xs" aria-hidden="true" style="color:var(--teal)"></i>
+                    HIPAA Secure · No credit card required
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATS ── -->
+  <section id="stats" aria-label="Key statistics">
+    <div class="container" style="max-width:1200px">
+      <div class="row g-0 text-center">
+        <div class="col-6 col-md-3 stat"><div class="stat-n">15%</div><div class="stat-l">Avg. body weight lost</div></div>
+        <div class="col-6 col-md-3 stat"><div class="stat-n">12,000+</div><div class="stat-l">Patients treated</div></div>
+        <div class="col-6 col-md-3 stat"><div class="stat-n">48 hrs</div><div class="stat-l">Avg. to first prescription</div></div>
+        <div class="col-6 col-md-3 stat"><div class="stat-n">4.9 ★</div><div class="stat-l">Average patient rating</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ── -->
+  <section id="how" aria-labelledby="how-h2">
+    <div class="container" style="max-width:1200px">
+      <div class="section-intro fade-up mb-5">
+        <p class="eyebrow">The Process</p>
+        <h2 id="how-h2" class="section-title">Three steps to <em>real results</em></h2>
+        <p class="mt-3" style="color:var(--slate);font-size:17px">From sign-up to treatment in as little as 48 hours — no clinic visit required.</p>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-md-4 fade-up" style="transition-delay:.05s">
+          <div class="step-card">
+            <span class="step-ghost" aria-hidden="true">01</span>
+            <div class="step-icon" aria-hidden="true">
+              <i class="fas fa-clipboard-list"></i>
+            </div>
+            <h3 class="step-title">Complete your health assessment</h3>
+            <p class="step-desc">Our secure 5-minute intake covers your medical history, weight goals, and current health. Everything stays end-to-end encrypted.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4 fade-up" style="transition-delay:.12s">
+          <div class="step-card">
+            <span class="step-ghost" aria-hidden="true">02</span>
+            <div class="step-icon" aria-hidden="true">
+              <i class="fas fa-video"></i>
+            </div>
+            <h3 class="step-title">Meet your board-certified doctor</h3>
+            <p class="step-desc">Book a private video consultation at a time that suits you. Your physician reviews your history and designs a personalised treatment plan.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4 fade-up" style="transition-delay:.19s">
+          <div class="step-card">
+            <span class="step-ghost" aria-hidden="true">03</span>
+            <div class="step-icon" aria-hidden="true">
+              <i class="fas fa-box-open"></i>
+            </div>
+            <h3 class="step-title">Receive your treatment at home</h3>
+            <p class="step-desc">FDA-approved medication ships in discreet packaging with free 2-day delivery. Your care team checks in 48 hours after your first dose.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DOCTORS ── -->
+  <section id="doctors" aria-labelledby="doc-h2">
+    <div class="container" style="max-width:1200px">
+      <div class="section-intro fade-up mb-5">
+        <p class="eyebrow">Our Medical Team</p>
+        <h2 id="doc-h2" class="section-title">Meet your <em>care team</em></h2>
+        <p class="mt-3" style="color:var(--slate);font-size:17px">Every VitalPath physician is board-certified, licensed in your state, and specialises in metabolic medicine.</p>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-md-4 d-flex fade-up" style="transition-delay:.05s">
+          <article class="doc-card w-100" aria-label="Dr. Emily Chen, Obesity Medicine">
+            <img src="images/doctor-emily-chen.jpg"
+                 alt="Dr. Emily Chen smiling in professional attire"
+                 class="doc-photo" loading="lazy" width="400" height="240">
+            <div class="doc-body">
+              <p class="doc-name">Dr. Emily Chen, MD</p>
+              <p class="doc-spec">Obesity Medicine &amp; Endocrinology</p>
+              <div class="doc-chips"><span class="chip">Board Certified</span><span class="chip">Yale Medicine</span><span class="chip">15 yrs exp.</span></div>
+              <p class="doc-bio">Specialises in metabolic health and GLP-1 therapy with over 3,000 personalised treatment plans delivered.</p>
+              <a href="#booking" class="btn btn-ghost-teal w-100 d-flex justify-content-center">Book with Dr. Chen</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4 d-flex fade-up" style="transition-delay:.12s">
+          <article class="doc-card w-100" aria-label="Dr. Marcus Rivera, Internal Medicine">
+            <img src="images/doctor-marcus-rivera.jpg"
+                 alt="Dr. Marcus Rivera in a clinical setting"
+                 class="doc-photo" loading="lazy" width="400" height="240">
+            <div class="doc-body">
+              <p class="doc-name">Dr. Marcus Rivera, MD</p>
+              <p class="doc-spec">Internal Medicine &amp; Metabolic Health</p>
+              <div class="doc-chips"><span class="chip">Board Certified</span><span class="chip">Johns Hopkins</span><span class="chip">12 yrs exp.</span></div>
+              <p class="doc-bio">Focuses on evidence-based weight management and cardiovascular risk reduction alongside GLP-1 protocols.</p>
+              <a href="#booking" class="btn btn-ghost-teal w-100 d-flex justify-content-center">Book with Dr. Rivera</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4 d-flex fade-up" style="transition-delay:.19s">
+          <article class="doc-card w-100" aria-label="Dr. Sarah Patel, Family Medicine">
+            <img src="images/doctor-sarah-patel.jpg"
+                 alt="Dr. Sarah Patel, a friendly healthcare professional"
+                 class="doc-photo" loading="lazy" width="400" height="240">
+            <div class="doc-body">
+              <p class="doc-name">Dr. Sarah Patel, MD</p>
+              <p class="doc-spec">Family Medicine &amp; Weight Management</p>
+              <div class="doc-chips"><span class="chip">Board Certified</span><span class="chip">Stanford Med</span><span class="chip">10 yrs exp.</span></div>
+              <p class="doc-bio">Takes a whole-person approach to weight management, combining GLP-1 therapy with sustainable lifestyle habits.</p>
+              <a href="#booking" class="btn btn-ghost-teal w-100 d-flex justify-content-center">Book with Dr. Patel</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section id="testimonials" aria-labelledby="test-h2">
+    <div class="container" style="max-width:900px">
+      <div class="section-intro fade-up mb-5">
+        <p class="eyebrow">Patient Stories</p>
+        <h2 id="test-h2" class="section-title">Real results, <em style="color:#FCD34D">real people</em></h2>
+        <p class="mt-3 lead" style="color:rgba(255,255,255,.65)">Thousands have transformed their health with VitalPath.</p>
+      </div>
+
+      <div id="testCarousel" class="carousel slide fade-up" style="transition-delay:.1s;padding-bottom:80px"
+           data-bs-ride="carousel" data-bs-interval="6000"
+           aria-label="Patient testimonials">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#testCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonial 1"></button>
+          <button type="button" data-bs-target="#testCarousel" data-bs-slide-to="1" aria-label="Testimonial 2"></button>
+          <button type="button" data-bs-target="#testCarousel" data-bs-slide-to="2" aria-label="Testimonial 3"></button>
+          <button type="button" data-bs-target="#testCarousel" data-bs-slide-to="3" aria-label="Testimonial 4"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="test-card">
+              <div class="test-result"><i class="fas fa-trophy fa-xs" aria-hidden="true" style="color:#FCD34D"></i> Lost 34 lbs in 5 months · BMI 32 → 27</div>
+              <div class="test-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote class="test-quote">"I've tried every diet imaginable. VitalPath was different — Dr. Chen actually listened, explained exactly how GLP-1 works for my body, and the medication arrived in three days. I haven't felt this good in fifteen years."</blockquote>
+              <div class="test-author">
+                <div class="test-avatar" aria-hidden="true">JM</div>
+                <div><p class="test-name mb-0">Jennifer M.</p><p class="test-loc mb-0">47 years old · Austin, TX</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="test-card">
+              <div class="test-result"><i class="fas fa-trophy fa-xs" aria-hidden="true" style="color:#FCD34D"></i> Lost 28 lbs in 4 months · A1C 7.2 → 5.8</div>
+              <div class="test-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote class="test-quote">"As a Type 2 diabetic, my GP wasn't offering many options. With VitalPath I got a GLP-1 prescription and actually reversed my pre-diabetic trend. The follow-up care is incredible — they check in every week."</blockquote>
+              <div class="test-author">
+                <div class="test-avatar" style="background:var(--teal-dim)" aria-hidden="true">RK</div>
+                <div><p class="test-name mb-0">Robert K.</p><p class="test-loc mb-0">52 years old · Denver, CO</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="test-card">
+              <div class="test-result"><i class="fas fa-trophy fa-xs" aria-hidden="true" style="color:#FCD34D"></i> Lost 41 lbs in 6 months · Off blood pressure meds</div>
+              <div class="test-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote class="test-quote">"I work 50-hour weeks and can't get to appointments. VitalPath fits into my schedule — and the results speak for themselves. I'm off blood pressure medication for the first time in eight years."</blockquote>
+              <div class="test-author">
+                <div class="test-avatar" style="background:#087870" aria-hidden="true">MT</div>
+                <div><p class="test-name mb-0">Michelle T.</p><p class="test-loc mb-0">41 years old · Portland, OR</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="test-card">
+              <div class="test-result"><i class="fas fa-trophy fa-xs" aria-hidden="true" style="color:#FCD34D"></i> Lost 22 lbs in 3 months · Cholesterol normalised</div>
+              <div class="test-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote class="test-quote">"I was sceptical about telehealth at first, but the doctors here are incredibly thorough. Dr. Patel reviewed my full history and asked all the right questions — I felt completely confident."</blockquote>
+              <div class="test-author">
+                <div class="test-avatar" style="background:#087870" aria-hidden="true">DL</div>
+                <div><p class="test-name mb-0">David L.</p><p class="test-loc mb-0">44 years old · Chicago, IL</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#testCarousel" data-bs-slide="prev" aria-label="Previous testimonial">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testCarousel" data-bs-slide="next" aria-label="Next testimonial">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section id="faq" aria-labelledby="faq-h2">
+    <div class="container" style="max-width:760px">
+      <div class="section-intro fade-up mb-5">
+        <p class="eyebrow">Common Questions</p>
+        <h2 id="faq-h2" class="section-title">Frequently asked <em>questions</em></h2>
+        <p class="mt-3" style="color:var(--slate);font-size:17px">Everything you need to know about GLP-1 therapy and how VitalPath works.</p>
+      </div>
+
+      <div class="accordion fade-up" id="faqAccordion" style="transition-delay:.1s">
+
+        <div class="accordion-item mb-2">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+              What is GLP-1 therapy and how does it work for weight loss?
+            </button>
+          </h3>
+          <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              GLP-1 receptor agonists are FDA-approved medications that mimic a natural hormone regulating appetite and blood sugar. They slow digestion and reduce hunger signals, helping patients lose 15–22% of body weight on average in clinical trials. Common medications include semaglutide (Wegovy®) and tirzepatide (Zepbound®).
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item mb-2">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+              Am I a candidate for GLP-1 therapy?
+            </button>
+          </h3>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              GLP-1 therapy is typically prescribed for adults with a BMI of 27+ with a weight-related health condition, or a BMI of 30+. Our doctors evaluate your full history during your consultation. It is not appropriate for those with a personal or family history of medullary thyroid cancer or MEN2 syndrome.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item mb-2">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+              How much does treatment cost? Is it covered by insurance?
+            </button>
+          </h3>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Our consultation and care coordination fee is $99/month. Medication costs vary depending on your insurance — many plans cover GLP-1 medications for eligible patients. We help navigate coverage and provide superbills for reimbursement. Cash-pay options start at $299/month including medication.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item mb-2">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+              What are the common side effects?
+            </button>
+          </h3>
+          <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              The most common side effects are gastrointestinal — nausea, diarrhoea, and constipation — especially when starting or increasing doses. These typically subside within the first few weeks. Our protocol uses slow dose titration to minimise side effects. Your doctor will discuss your personal risk profile during your consultation.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item mb-2">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+              How quickly will I receive my medication?
+            </button>
+          </h3>
+          <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Once your doctor approves your prescription (typically within 24–48 hours of your consultation), your medication ships via our pharmacy partners with free 2-day delivery. You'll receive tracking info and our team checks in 48 hours after your first dose.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+              Is my information private and HIPAA compliant?
+            </button>
+          </h3>
+          <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Absolutely. VitalPath uses end-to-end encryption for all communications and data storage. We are fully HIPAA compliant and work exclusively with certified Business Associates. Your health information is never sold to third parties — it is only shared with your care team and pharmacy as required for your treatment.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA BAND ── -->
+  <section id="cta-band" aria-labelledby="cta-h2">
+    <h2 id="cta-h2" class="section-title">Ready to start your journey?</h2>
+    <p class="lead">Book your free consultation today. No commitment, no credit card required.</p>
+    <a href="#booking" class="cta-btn-inv">
+      Book Free Consultation <i class="fas fa-arrow-right" aria-hidden="true"></i>
+    </a>
+  </section>
+
+  </main>
+
+  <!-- ══ FOOTER ════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container" style="max-width:1200px">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <p class="footer-brand mb-2">Vital<span>Path</span></p>
+          <p class="footer-tagline mb-4">Compassionate, evidence-based GLP-1 telehealth. Board-certified doctors. Real results.</p>
+          <div class="d-flex gap-2">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="X / Twitter"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <p class="footer-col-title">Services</p>
+          <a href="#">Weight Loss</a>
+          <a href="#">Diabetes Care</a>
+          <a href="#">Metabolic Health</a>
+          <a href="#">Nutrition Coaching</a>
+        </div>
+        <div class="col-6 col-lg-2">
+          <p class="footer-col-title">Company</p>
+          <a href="#">About Us</a>
+          <a href="#">Our Doctors</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="col-lg-4">
+          <p class="footer-col-title">Legal &amp; Compliance</p>
+          <div class="row">
+            <div class="col-6">
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+              <a href="#">HIPAA Notice</a>
+            </div>
+            <div class="col-6">
+              <a href="#">Telehealth Consent</a>
+              <a href="#">Nondiscrimination</a>
+              <a href="#">Cookie Policy</a>
+            </div>
+          </div>
+          <div class="d-flex gap-2 mt-3 flex-wrap">
+            <span class="footer-badge"><i class="fas fa-shield-halved" aria-hidden="true"></i> HIPAA</span>
+            <span class="footer-badge"><i class="fas fa-lock" aria-hidden="true"></i> SOC 2 II</span>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <p class="footer-disclaimer mb-4">
+        <strong>Medical Disclaimer:</strong> VitalPath is a telehealth platform connecting patients with licensed healthcare providers. Our services do not replace a relationship with a primary care physician. GLP-1 medications require a prescription. Results vary by individual and are not guaranteed. This website does not provide medical advice. Not available in all states.
+      </p>
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <p class="footer-copy mb-0">© 2026 VitalPath Health, Inc. All rights reserved.</p>
+        <p class="footer-copy mb-0">Licensed in 48 states · DEA Registered · Board-Certified Physicians</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══ SCRIPTS ═══════════════════════════ -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+          integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+          crossorigin="anonymous"></script>
+
+  <!-- Custom scripts -->
+  <script src="js/glp1-telehealth.js"></script>
+</body>
+</html>
